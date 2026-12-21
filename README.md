@@ -75,6 +75,12 @@ Computer Science Undergraduate | Java Developer | Android & Web Developer | DSA 
 
 # 🚀 Featured Projects
 
+- [**ApplyTrack**](https://github.com/shaikfayaz999/ApplyTrack): MERN placement application tracker with a local demo and integration tests.
+- [**Portfolio**](https://shaik-fayaz-portfolio.vercel.app/): Live site with software project case studies.
+- [**ClaimLens**](https://github.com/shaikfayaz999/CLAIM-LENS-PROJECT): Academic team project for evidence-based claim verification.
+- [**Privacy-Preserving Edge-Based Face Recognition**](https://github.com/shaikfayaz999/Privacy-Preserving-Edge-Based-Face-Recognition): Android dissertation project, in progress.
+
+
 ## 🎓 University Management System
 
 A role-based web application for managing university operations.
